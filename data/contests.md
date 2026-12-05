@@ -1,85 +1,85 @@
 # Bittensor contests with an entry fee, and what a new entry is getting there
 
-There are 74 contests in this list, in order of subnet number: the ones whose entry fee stood at $1 or more at this reading or at some reading in the 30 days before it, so a few of them cost less than that today. Everything was read from the Bittensor chain up to December 4, 2026 at 12:07 UTC. Each contest has its own page at c/NUMBER.md with the full record, and it is worth reading before any decision, because one row cannot carry what a page can.
+There are 74 contests in this list, in order of subnet number: the ones whose entry fee stood at $1 or more at this reading or at some reading in the 30 days before it, so a few of them cost less than that today. Everything was read from the Bittensor chain up to December 5, 2026 at 12:07 UTC. Each contest has its own page at c/NUMBER.md with the full record, and it is worth reading before any decision, because one row cannot carry what a page can.
 
-Across all 122 contests that were read, 2,801 wallets paid $331,827 in entry fees over the last 14 days, and 1,162 of those wallets, which is 41%, have so far been paid at least $5 less than they spent.
+Across all 122 contests that were read, 2,831 wallets paid $322,349 in entry fees over the last 14 days, and 1,167 of those wallets, which is 41%, have so far been paid at least $5 less than they spent.
 
 | Subnet | Contest | Fee now | Slots taken | New entries | Fee they paid | Still in | Fee back so far | Paid a day today | Days for the fee at that pay | Month: got the fee back | Month: typical result | Largest wallet takes | Notes |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: | --- |
-| 3 | [Teutonic](c/3.md) | $167 | 256 of 256 | 109 | $191 | 109 of 109 | 61 of 109 | $0.00 | not paid today | 76% (28 of 37) | +$774 | 80% | full |
-| 5 | [Hone](c/5.md) | $33.56 | 256 of 256 | 358 | $56.96 | 81 of 358 | 131 of 358 | $25.97 | most are removed first | 24% (114 of 478) | -$22.64 | 20% | full |
-| 6 | [Numinous](c/6.md) | $33.48 | 256 of 256 | 8 | $37.60 | 8 of 8 | 0 of 8 | $0.01 | 3055 | 0% (0 of 27) | -$42.98 | 16% | full |
-| 7 | [Tensorader](c/7.md) | $18.62 | 256 of 256 | 285 | $3.80 | 131 of 285 | 106 of 285 | $0.00 | not paid today | too few | too few | 7% | a new contest took this number on Nov 23; the fee now is far from what the new entries paid; full |
-| 9 | [iota](c/9.md) | $0.08 | 256 of 256 | 21 | $0.48 | 21 of 21 | 0 of 21 | $0.00 | not paid today | 0% (0 of 50) | -$0.14 | 50% | the fee now is far from what the new entries paid; full |
-| 11 | [TrajectoryRL](c/11.md) | $3.35 | 256 of 256 | 15 | $3.71 | 15 of 15 | 2 of 15 | $0.00 | not paid today | 3% (2 of 76) | -$4.75 | 40% | full |
-| 13 | [Data Universe](c/13.md) | $0.08 | 256 of 256 | 718 | $2.13 | 98 of 718 | 654 of 718 | $2.13 | most are removed first | 24% (227 of 957) | -$2.71 | 4% | the fee now is far from what the new entries paid; full |
-| 15 | [ORO](c/15.md) | $16.74 | 256 of 256 | 700 | $23.95 | 176 of 700 | 35 of 700 | $0.00 | not paid today | 5% (48 of 955) | -$25.42 | 95% | full |
-| 16 | [bitads](c/16.md) | $167 | 84 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | none |
-| 18 | [Zeus](c/18.md) | $167 | 257 of 257 | 6 | $20.23 | 6 of 6 | 2 of 6 | $0.60 | 279 | too few | too few | 55% | the fee now is far from what the new entries paid; full |
-| 19 | [blockmachine](c/19.md) | $167 | 256 of 256 | 12 | $181 | 12 of 12 | 8 of 12 | $45.13 | 4 | 55% (6 of 11) | +$139 | 15% | full |
-| 20 | [Witness](c/20.md) | $33.48 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
-| 21 | [AdTAO](c/21.md) | $16.74 | 256 of 256 | 17 | $18.69 | 17 of 17 | 0 of 17 | $0.00 | not paid today | 2% (1 of 43) | -$21.54 | 40% | full |
-| 22 | [Desearch](c/22.md) | $0.31 | 256 of 256 | 709 | $3.91 | 145 of 709 | 558 of 709 | $3.75 | most are removed first | 60% (577 of 965) | +$1.46 | 19% | the fee now is far from what the new entries paid; full |
-| 24 | [ms.computer](c/24.md) | $19.94 | 1,024 of 1,024 | 1,672 | $18.32 | 568 of 1,672 | 1,050 of 1,672 | $0.55 | most are removed first | 88% (651 of 742) | +$46.48 | 16% | full |
-| 26 | [Pocket](c/26.md) | $167 | 224 of 256 | 13 | $0.12 | 13 of 13 | 1 of 13 | $0.00 | not paid today | under 1% (1 of 207) | -$0.12 | 100% | a new contest took this number on Nov 16; the fee now is far from what the new entries paid |
-| 28 | [SayGM](c/28.md) | $33.03 | 256 of 256 | 61 | $37.61 | 61 of 61 | 52 of 61 | $0.00 | not paid today | 93% (53 of 57) | +$524 | 17% | full |
-| 30 | [Endure Network](c/30.md) | $113 | 65 of 96 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 38% | none |
-| 31 | [rec4ll](c/31.md) | $166 | 256 of 256 | 575 | $52.43 | 218 of 575 | 141 of 575 | $8.44 | most are removed first | 46% (113 of 248) | -$4.03 | under 1% | the fee now is far from what the new entries paid; full |
-| 32 | [ItsAI](c/32.md) | $4.17 | 256 of 256 | 720 | $6.54 | 146 of 720 | 449 of 720 | $3.88 | most are removed first | 70% (666 of 958) | +$6.36 | 28% | full |
-| 34 | [Yugos](c/34.md) | $83.70 | 256 of 256 | 3 | too few | too few | too few | too few | too few new entries | 26% (6 of 23) | -$97.46 | 85% | full |
-| 35 | [TTedu](c/35.md) | $29.63 | 256 of 256 | 154 | $0.14 | 154 of 154 | 4 of 154 | $0.00 | not paid today | 0% (0 of 249) | -$0.17 | 71% | a new contest took this number on Nov 12; the fee now is far from what the new entries paid; full |
-| 36 | [Weir](c/36.md) | $50.22 | 87 of 256 | 0 | too few | too few | too few | too few | too few new entries | 39% (7 of 18) | -$15.40 | 37% | none |
-| 38 | [ChronoLLM](c/38.md) | $124 | 256 of 256 | 2 | too few | too few | too few | too few | too few new entries | too few | too few | 75% | full |
-| 40 | [Ralph](c/40.md) | $166 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
-| 41 | [Almanac](c/41.md) | $16.74 | 256 of 256 | 13 | $18.59 | 13 of 13 | 0 of 13 | $0.23 | 73 | 60% (6 of 10) | +$37.82 | 82% | full |
-| 43 | [Graphite](c/43.md) | $16.74 | 256 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | 46% | full |
-| 44 | [Score](c/44.md) | $8.48 | 256 of 256 | 320 | $11.06 | 214 of 320 | 99 of 320 | $0.00 | not paid today | 33% (212 of 652) | -$11.16 | 41% | full |
-| 46 | [Instant](c/46.md) | $16.74 | 256 of 256 | 11 | $19.50 | 11 of 11 | 11 of 11 | $0.00 | not paid today | too few | too few | nobody is paid | full |
-| 47 | [Optia](c/47.md) | $16.74 | 219 of 256 | 0 | too few | too few | too few | too few | too few new entries | 0% (0 of 215) | -$0.15 | nobody is paid | a new contest took this number on Nov 14 |
-| 49 | [Nepher Robotics](c/49.md) | $8.37 | 256 of 256 | 7 | $9.16 | 7 of 7 | 1 of 7 | $0.00 | not paid today | 38% (6 of 16) | -$10.77 | 69% | full |
-| 50 | [Synth](c/50.md) | $134 | 256 of 256 | 45 | $153 | 44 of 45 | 8 of 45 | $0.73 | 183 | 14% (14 of 98) | -$141 | 16% | 50% of the price is collateral, released as the entry earns; full |
-| 51 | [lium.io](c/51.md) | $83.70 | 256 of 256 | 8 | $92.40 | 8 of 8 | 2 of 8 | $5.30 | 16 | 46% (6 of 13) | -$42.66 | 79% | full |
-| 52 | [Dojo](c/52.md) | $167 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | full |
-| 57 | [Roa](c/57.md) | $166 | 10 of 2,500 | 8 | $67.04 | 7 of 8 | 0 of 8 | $0.00 | not paid today | 0% (0 of 205) | -$0.11 | 100% | none |
-| 58 | [Attune](c/58.md) | $26.42 | 536 of 1,024 | 200 | $2.38 | 200 of 200 | 51 of 200 | $0.00 | not paid today | 8% (6 of 79) | -$65.45 | 20% | the fee now is far from what the new entries paid |
-| 65 | [True Performance Network](c/65.md) | $33.48 | 256 of 256 | 10 | $36.63 | 10 of 10 | 1 of 10 | $0.00 | not paid today | too few | too few | 100% | full |
-| 67 | [Harnyx](c/67.md) | $0.08 | 256 of 256 | 448 | $0.64 | 176 of 448 | 353 of 448 | $0.00 | not paid today | 68% (649 of 955) | +$7.88 | 36% | the fee now is far from what the new entries paid; full |
-| 70 | [Fugal](c/70.md) | $0.08 | 128 of 128 | 89 | $0.39 | 46 of 89 | 6 of 89 | $0.00 | not paid today | 43% (238 of 555) | -$0.12 | 100% | the fee now is far from what the new entries paid; full |
-| 73 | [Elenost](c/73.md) | $83.70 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
-| 74 | [Gittensor](c/74.md) | $25.11 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | full |
-| 75 | [Hippius](c/75.md) | $167 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
-| 78 | [Sentinel](c/78.md) | $83.70 | 256 of 256 | 132 | $0.10 | 132 of 132 | 0 of 132 | $0.00 | not paid today | 0% (0 of 274) | -$0.14 | nobody is paid | a new contest took this number on Nov 10; the fee now is far from what the new entries paid; full |
-| 79 | [MVTRX](c/79.md) | $13.50 | 256 of 256 | 718 | $12.39 | 142 of 718 | 399 of 718 | $5.63 | most are removed first | 49% (474 of 959) | -$0.74 | 15% | full |
-| 82 | [Noah](c/82.md) | $166 | 81 of 82 | 5 | $184 | 5 of 5 | 0 of 5 | $0.44 | 377 | 44% (4 of 9) | -$137 | 41% | 95% of the price is collateral, released as the entry earns |
-| 83 | [CliqueAI](c/83.md) | $16.74 | 256 of 256 | 15 | $18.32 | 13 of 15 | 0 of 15 | $0.00 | not paid today | 0% (0 of 34) | -$21.42 | 28% | full |
-| 84 | [Soren](c/84.md) | $167 | 256 of 256 | 641 | $0.11 | 236 of 641 | 2 of 641 | $0.00 | not paid today | too few | too few | 80% | a new contest took this number on Nov 20; the fee now is far from what the new entries paid; full |
-| 86 | [OnSale](c/86.md) | $16.74 | 8 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | none |
-| 88 | [Investing](c/88.md) | $1.67 | 256 of 256 | 45 | $2.03 | 45 of 45 | 19 of 45 | $0.03 | 59 | 36% (37 of 102) | -$1.98 | 10% | full |
-| 89 | [InfiniteQuant](c/89.md) | $4.18 | 256 of 256 | 81 | $4.67 | 81 of 81 | 3 of 81 | $0.00 | not paid today | 10% (11 of 115) | -$5.27 | 71% | full |
-| 91 | [cascade](c/91.md) | $16.74 | 256 of 256 | 13 | $18.54 | 13 of 13 | 2 of 13 | $0.00 | not paid today | too few | too few | 84% | full |
-| 92 | [REAX](c/92.md) | $83.70 | 256 of 256 | 40 | $92.80 | 40 of 40 | 20 of 40 | $27.41 | 3 | 49% (21 of 43) | -$5.37 | 38% | full |
-| 96 | [Verathos](c/96.md) | $16.74 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 47% | full |
-| 97 | [Ingot](c/97.md) | $8.37 | 256 of 256 | 60 | $9.94 | 60 of 60 | 3 of 60 | $0.00 | not paid today | 19% (25 of 131) | -$10.74 | 50% | full |
-| 98 | [NeverPlayAlone](c/98.md) | $8.37 | 256 of 256 | 10 | $9.19 | 10 of 10 | 1 of 10 | $0.00 | not paid today | 0% (0 of 43) | -$11.16 | 100% | full |
-| 99 | [Axonry](c/99.md) | $83.70 | 256 of 256 | 146 | $95.37 | 146 of 146 | 6 of 146 | $0.00 | not paid today | 1% (3 of 287) | -$0.44 | 100% | a new contest took this number on Nov 6; full |
-| 101 | [Tag101](c/101.md) | $3.97 | 256 of 256 | 717 | $4.03 | 51 of 717 | 601 of 717 | $5.31 | most are removed first | 46% (439 of 958) | -$0.60 | 56% | full |
-| 102 | [ConnitoAI](c/102.md) | $1.50 | 256 of 256 | 717 | $5.19 | 126 of 717 | 147 of 717 | $0.00 | not paid today | 6% (54 of 949) | -$2.42 | 100% | the fee now is far from what the new entries paid; full |
-| 104 | [TAOstatus](c/104.md) | $83.70 | 64 of 64 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
-| 105 | [Beam](c/105.md) | $0.08 | 256 of 256 | 233 | $0.40 | 77 of 233 | 98 of 233 | $1.47 | most are removed first | 33% (178 of 546) | -$0.70 | 28% | the fee now is far from what the new entries paid; full |
-| 108 | [ChipForge](c/108.md) | $8.37 | 216 of 256 | 3 | too few | too few | too few | too few | too few new entries | 14% (3 of 21) | -$10.74 | 100% | none |
-| 112 | [THOR](c/112.md) | $166 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
-| 113 | [Elo](c/113.md) | $167 | 256 of 256 | 246 | $0.10 | 246 of 246 | 1 of 246 | $0.00 | not paid today | 43% (63 of 146) | -$0.14 | 100% | a new contest took this number on Nov 17; the fee now is far from what the new entries paid; full |
-| 114 | [bitts.io](c/114.md) | $83.70 | 256 of 256 | 84 | $96.92 | 75 of 84 | 2 of 84 | $0.00 | not paid today | 3% (4 of 155) | -$53.91 | 40% | full |
-| 116 | [Carbon](c/116.md) | $0.10 | 512 of 512 | 602 | $0.45 | 383 of 602 | 0 of 602 | $0.00 | not paid today | under 1% (1 of 959) | -$0.70 | 100% | the fee now is far from what the new entries paid; full |
-| 117 | [everyframe.studio](c/117.md) | $8.37 | 208 of 256 | 4 | too few | too few | too few | too few | too few new entries | 81% (25 of 31) | +$343 | 93% | none |
-| 120 | [Affine](c/120.md) | $90.35 | 1,000 of 1,000 | 570 | $151 | 366 of 570 | 3 of 570 | $0.00 | not paid today | 2% (8 of 503) | -$176 | 90% | full |
-| 123 | [MANTIS](c/123.md) | $25.11 | 256 of 256 | 11 | $27.24 | 7 of 11 | 0 of 11 | $0.04 | 661 | 10% (2 of 20) | -$27.86 | 16% | full |
-| 124 | [Swarm](c/124.md) | $83.70 | 256 of 256 | 57 | $95.39 | 57 of 57 | 11 of 57 | $0.00 | not paid today | 13% (7 of 52) | -$107 | 71% | full |
-| 126 | [Attelier](c/126.md) | $33.48 | 256 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | full |
-| 129 | [Microtensor](c/129.md) | $1.67 | 204 of 256 | 123 | $4.30 | 123 of 123 | 8 of 123 | $0.00 | not paid today | too few | too few | 30% | none |
-| 130 | [sha](c/130.md) | $1.58 | 256 of 256 | 236 | $1.49 | 132 of 236 | 0 of 236 | $0.00 | not paid today | too few | too few | nobody is paid | full |
-| 132 | [kitani](c/132.md) | $50.13 | 117 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 28% | none |
-| 133 | [signet](c/133.md) | $103 | 2 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | none |
+| 3 | [Teutonic](c/3.md) | $143 | 256 of 256 | 97 | $187 | 97 of 97 | 54 of 97 | $0.00 | not paid today | 75% (36 of 48) | +$417 | 100% | full |
+| 5 | [Hone](c/5.md) | $22.81 | 256 of 256 | 360 | $56.83 | 84 of 360 | 122 of 360 | $21.37 | most are removed first | 25% (118 of 477) | -$21.90 | 20% | full |
+| 6 | [Numinous](c/6.md) | $28.62 | 256 of 256 | 7 | $37.07 | 7 of 7 | 0 of 7 | $0.00 | not paid today | 0% (0 of 26) | -$39.47 | 15% | full |
+| 7 | [Tensorader](c/7.md) | $14.31 | 256 of 256 | 345 | $12.91 | 137 of 345 | 125 of 345 | $0.10 | most are removed first | too few | too few | 6% | a new contest took this number on Nov 23; full |
+| 9 | [iota](c/9.md) | $0.07 | 256 of 256 | 21 | $0.48 | 21 of 21 | 0 of 21 | $0.00 | not paid today | 0% (0 of 52) | -$0.13 | 50% | the fee now is far from what the new entries paid; full |
+| 11 | [TrajectoryRL](c/11.md) | $2.86 | 256 of 256 | 17 | $3.71 | 17 of 17 | 3 of 17 | $0.00 | not paid today | 3% (2 of 69) | -$4.75 | 37% | full |
+| 13 | [Data Universe](c/13.md) | $2.68 | 256 of 256 | 717 | $2.12 | 109 of 717 | 663 of 717 | $2.15 | most are removed first | 28% (263 of 956) | -$2.62 | 4% | full |
+| 15 | [ORO](c/15.md) | $18.14 | 256 of 256 | 684 | $23.82 | 199 of 684 | 35 of 684 | $0.00 | not paid today | 5% (48 of 953) | -$24.66 | 95% | full |
+| 16 | [bitads](c/16.md) | $143 | 84 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | none |
+| 18 | [Zeus](c/18.md) | $143 | 257 of 257 | 4 | too few | too few | too few | too few | too few new entries | 60% (3 of 5) | +$37.95 | 58% | full |
+| 19 | [blockmachine](c/19.md) | $143 | 256 of 256 | 12 | $182 | 12 of 12 | 7 of 12 | $37.24 | 4 | 64% (7 of 11) | +$163 | 17% | full |
+| 20 | [Witness](c/20.md) | $28.62 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
+| 21 | [AdTAO](c/21.md) | $14.31 | 256 of 256 | 14 | $18.59 | 14 of 14 | 0 of 14 | $0.00 | not paid today | 0% (0 of 44) | -$21.54 | 40% | full |
+| 22 | [Desearch](c/22.md) | $0.07 | 256 of 256 | 708 | $2.73 | 153 of 708 | 582 of 708 | $3.10 | most are removed first | 59% (566 of 964) | +$1.50 | 18% | the fee now is far from what the new entries paid; full |
+| 24 | [ms.computer](c/24.md) | $14.31 | 1,024 of 1,024 | 1,657 | $18.38 | 543 of 1,657 | 974 of 1,657 | $3.47 | most are removed first | 89% (742 of 837) | +$43.35 | 9% | full |
+| 26 | [Pocket](c/26.md) | $143 | 224 of 256 | 7 | $0.12 | 7 of 7 | 1 of 7 | $0.00 | not paid today | under 1% (1 of 213) | -$0.12 | 100% | a new contest took this number on Nov 16; the fee now is far from what the new entries paid |
+| 28 | [SayGM](c/28.md) | $28.23 | 256 of 256 | 64 | $36.62 | 64 of 64 | 55 of 64 | $5.06 | 6 | 93% (54 of 58) | +$537 | 34% | full |
+| 30 | [Endure Network](c/30.md) | $48.35 | 65 of 96 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 39% | none |
+| 31 | [rec4ll](c/31.md) | $142 | 256 of 256 | 578 | $52.43 | 250 of 578 | 144 of 578 | $6.99 | most are removed first | 44% (122 of 276) | -$5.36 | under 1% | full |
+| 32 | [ItsAI](c/32.md) | $4.51 | 256 of 256 | 717 | $6.37 | 144 of 717 | 416 of 717 | $3.32 | most are removed first | 70% (672 of 959) | +$6.35 | 31% | full |
+| 34 | [Yugos](c/34.md) | $71.54 | 256 of 256 | 4 | too few | too few | too few | too few | too few new entries | 26% (5 of 19) | -$97.46 | 85% | full |
+| 35 | [TTedu](c/35.md) | $22.60 | 256 of 256 | 157 | $0.14 | 157 of 157 | 7 of 157 | $0.00 | not paid today | 0% (0 of 250) | -$0.17 | 65% | a new contest took this number on Nov 12; the fee now is far from what the new entries paid; full |
+| 36 | [Weir](c/36.md) | $42.92 | 87 of 256 | 0 | too few | too few | too few | too few | too few new entries | 75% (6 of 8) | +$10,704 | 37% | none |
+| 38 | [ChronoLLM](c/38.md) | $106 | 256 of 256 | 2 | too few | too few | too few | too few | too few new entries | too few | too few | 75% | full |
+| 40 | [Ralph](c/40.md) | $142 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
+| 41 | [Almanac](c/41.md) | $14.31 | 256 of 256 | 12 | $18.90 | 12 of 12 | 1 of 12 | $0.32 | 44 | 55% (6 of 11) | +$19.43 | 45% | full |
+| 43 | [Graphite](c/43.md) | $14.31 | 256 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | 46% | full |
+| 44 | [Score](c/44.md) | $7.15 | 256 of 256 | 284 | $11.02 | 184 of 284 | 84 of 284 | $0.00 | not paid today | 32% (208 of 652) | -$10.89 | 47% | full |
+| 46 | [Instant](c/46.md) | $14.31 | 256 of 256 | 10 | $19.29 | 10 of 10 | 10 of 10 | $0.00 | not paid today | too few | too few | 8% | full |
+| 47 | [Optia](c/47.md) | $14.31 | 219 of 256 | 0 | too few | too few | too few | too few | too few new entries | 0% (0 of 215) | -$0.15 | nobody is paid | a new contest took this number on Nov 14 |
+| 49 | [Nepher Robotics](c/49.md) | $7.15 | 256 of 256 | 7 | $9.16 | 7 of 7 | 1 of 7 | $0.00 | not paid today | 38% (6 of 16) | -$10.77 | nobody is paid | full |
+| 50 | [Synth](c/50.md) | $21.77 | 256 of 256 | 43 | $150 | 42 of 43 | 9 of 43 | $1.19 | 18 | 13% (13 of 97) | -$141 | 17% | 50% of the price is collateral, released as the entry earns; the fee now is far from what the new entries paid; full |
+| 51 | [lium.io](c/51.md) | $71.54 | 256 of 256 | 8 | $92.40 | 8 of 8 | 3 of 8 | $0.00 | not paid today | 50% (7 of 14) | +$142 | 77% | full |
+| 52 | [Dojo](c/52.md) | $143 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | full |
+| 57 | [Roa](c/57.md) | $142 | 10 of 2,500 | 7 | $67.04 | 7 of 7 | 0 of 7 | $0.00 | not paid today | 0% (0 of 155) | -$0.11 | 100% | none |
+| 58 | [Attune](c/58.md) | $7.15 | 542 of 1,024 | 211 | $2.38 | 210 of 211 | 51 of 211 | $0.00 | not paid today | 8% (6 of 75) | -$65.45 | 20% | none |
+| 65 | [True Performance Network](c/65.md) | $28.62 | 256 of 256 | 10 | $36.63 | 10 of 10 | 1 of 10 | $0.00 | not paid today | too few | too few | 100% | full |
+| 67 | [Harnyx](c/67.md) | $0.07 | 256 of 256 | 431 | $0.31 | 196 of 431 | 333 of 431 | $1.37 | most are removed first | 70% (669 of 953) | +$8.91 | 31% | the fee now is far from what the new entries paid; full |
+| 70 | [Fugal](c/70.md) | $0.07 | 128 of 128 | 88 | $0.39 | 45 of 88 | 6 of 88 | $0.00 | not paid today | 41% (203 of 495) | -$0.12 | 100% | the fee now is far from what the new entries paid; full |
+| 73 | [Elenost](c/73.md) | $71.54 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
+| 74 | [Gittensor](c/74.md) | $21.46 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | full |
+| 75 | [Hippius](c/75.md) | $143 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
+| 78 | [Sentinel](c/78.md) | $71.54 | 256 of 256 | 131 | $0.10 | 131 of 131 | 0 of 131 | $0.00 | not paid today | 0% (0 of 276) | -$0.14 | nobody is paid | a new contest took this number on Nov 10; the fee now is far from what the new entries paid; full |
+| 79 | [MVTRX](c/79.md) | $11.58 | 256 of 256 | 720 | $12.47 | 144 of 720 | 394 of 720 | $5.00 | most are removed first | 50% (480 of 959) | +$0.04 | 17% | full |
+| 82 | [Noah](c/82.md) | $142 | 81 of 82 | 5 | $184 | 5 of 5 | 0 of 5 | $0.36 | 399 | 44% (4 of 9) | -$137 | 44% | 95% of the price is collateral, released as the entry earns |
+| 83 | [CliqueAI](c/83.md) | $14.31 | 256 of 256 | 15 | $18.32 | 13 of 15 | 0 of 15 | $0.00 | not paid today | 0% (0 of 35) | -$21.12 | 29% | full |
+| 84 | [Soren](c/84.md) | $143 | 256 of 256 | 619 | $0.11 | 251 of 619 | 5 of 619 | $0.00 | not paid today | 0% (0 of 37) | -$0.13 | 80% | a new contest took this number on Nov 20; the fee now is far from what the new entries paid; full |
+| 86 | [OnSale](c/86.md) | $14.31 | 8 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | none |
+| 88 | [Investing](c/88.md) | $1.43 | 256 of 256 | 44 | $2.03 | 44 of 44 | 20 of 44 | $0.00 | not paid today | 38% (37 of 97) | -$1.92 | 10% | full |
+| 89 | [InfiniteQuant](c/89.md) | $3.58 | 256 of 256 | 73 | $4.63 | 73 of 73 | 3 of 73 | $0.00 | not paid today | 11% (14 of 127) | -$4.85 | 71% | full |
+| 91 | [cascade](c/91.md) | $14.31 | 256 of 256 | 15 | $18.32 | 15 of 15 | 2 of 15 | $0.00 | not paid today | too few | too few | 80% | full |
+| 92 | [REAX](c/92.md) | $75.21 | 256 of 256 | 37 | $92.68 | 37 of 37 | 20 of 37 | $12.90 | 6 | 73% (32 of 44) | +$14.34 | 24% | full |
+| 96 | [Verathos](c/96.md) | $14.31 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 47% | full |
+| 97 | [Ingot](c/97.md) | $7.15 | 256 of 256 | 59 | $9.94 | 59 of 59 | 3 of 59 | $0.00 | not paid today | 19% (21 of 112) | -$10.69 | 50% | full |
+| 98 | [NeverPlayAlone](c/98.md) | $7.15 | 256 of 256 | 8 | $9.19 | 8 of 8 | 0 of 8 | $0.00 | not paid today | 3% (1 of 39) | -$11.15 | 100% | full |
+| 99 | [Axonry](c/99.md) | $71.54 | 256 of 256 | 130 | $95.32 | 130 of 130 | 6 of 130 | $0.00 | not paid today | under 1% (3 of 304) | -$0.44 | 100% | a new contest took this number on Nov 6; full |
+| 101 | [Tag101](c/101.md) | $3.40 | 256 of 256 | 717 | $3.97 | 34 of 717 | 601 of 717 | $4.42 | most are removed first | 46% (439 of 960) | -$0.61 | 57% | full |
+| 102 | [ConnitoAI](c/102.md) | $0.25 | 256 of 256 | 724 | $5.36 | 139 of 724 | 147 of 724 | $0.00 | not paid today | 6% (54 of 948) | -$1.66 | 100% | the fee now is far from what the new entries paid; full |
+| 104 | [TAOstatus](c/104.md) | $71.54 | 64 of 64 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
+| 105 | [Beam](c/105.md) | $0.07 | 256 of 256 | 222 | $0.38 | 89 of 222 | 98 of 222 | $1.75 | most are removed first | 33% (181 of 544) | -$0.51 | 27% | the fee now is far from what the new entries paid; full |
+| 108 | [ChipForge](c/108.md) | $7.15 | 218 of 256 | 3 | too few | too few | too few | too few | too few new entries | 21% (4 of 19) | -$10.74 | 74% | none |
+| 112 | [THOR](c/112.md) | $142 | 256 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | 100% | full |
+| 113 | [Elo](c/113.md) | $143 | 256 of 256 | 187 | $0.10 | 187 of 187 | 1 of 187 | $0.00 | not paid today | 31% (63 of 205) | -$0.10 | 100% | a new contest took this number on Nov 17; the fee now is far from what the new entries paid; full |
+| 114 | [bitts.io](c/114.md) | $71.54 | 256 of 256 | 84 | $96.92 | 75 of 84 | 2 of 84 | $0.00 | not paid today | 3% (4 of 151) | -$53.85 | 40% | full |
+| 116 | [Carbon](c/116.md) | $2.15 | 512 of 512 | 607 | $0.14 | 370 of 607 | 0 of 607 | $0.00 | not paid today | under 1% (1 of 954) | -$1.01 | 100% | the fee now is far from what the new entries paid; full |
+| 117 | [everyframe.studio](c/117.md) | $7.15 | 208 of 256 | 5 | $9.08 | 5 of 5 | 3 of 5 | $0.00 | not paid today | 73% (16 of 22) | +$173 | 89% | none |
+| 120 | [Affine](c/120.md) | $63.09 | 1,000 of 1,000 | 588 | $142 | 383 of 588 | 2 of 588 | $0.00 | not paid today | 2% (9 of 537) | -$167 | 90% | full |
+| 123 | [MANTIS](c/123.md) | $21.46 | 256 of 256 | 10 | $27.24 | 7 of 10 | 0 of 10 | $0.03 | 660 | 7% (1 of 15) | -$28.79 | 17% | full |
+| 124 | [Swarm](c/124.md) | $71.54 | 256 of 256 | 56 | $95.39 | 56 of 56 | 10 of 56 | $0.00 | not paid today | 17% (8 of 48) | -$107 | 71% | full |
+| 126 | [Attelier](c/126.md) | $28.62 | 256 of 256 | 1 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | full |
+| 129 | [Microtensor](c/129.md) | $1.43 | 207 of 256 | 161 | $4.01 | 161 of 161 | 8 of 161 | $0.00 | not paid today | too few | too few | 30% | none |
+| 130 | [sha](c/130.md) | $0.08 | 256 of 256 | 296 | $1.54 | 144 of 296 | 0 of 296 | $0.00 | not paid today | too few | too few | nobody is paid | the fee now is far from what the new entries paid; full |
+| 132 | [kitani](c/132.md) | $17.06 | 173 of 256 | 57 | $23.87 | 57 of 57 | 40 of 57 | $11.81 | 1 | too few | too few | 19% | none |
+| 133 | [signet](c/133.md) | $143 | 10 of 256 | 0 | too few | too few | too few | too few | too few new entries | too few | too few | nobody is paid | none |
 
 How to read the columns. "New entries" are the entries made 2 to 14 days ago, which is the best view of what a new entry gets today, and "Fee they paid" is the typical fee those entries paid, which matters when it is far from the fee now. "Still in" and "Fee back so far" are counts out of those new entries. "Paid a day today" is what a typical one that is still in is paid, and "Days for the fee at that pay" divides the fee now by that pay, so it holds only for an entry that lasts that long and is replaced by words where most entries are removed first or are not paid today. The two "Month" columns are about the entries made 14 to 30 days ago, each of which has had two full weeks: how many have by now been paid at least their fee, and what the typical entry was paid minus its fee before any cost of running it. A small group there says little. "Slots taken" matters because a full contest removes an entry for every new one.
 
