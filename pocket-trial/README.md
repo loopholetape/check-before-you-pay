@@ -1,6 +1,6 @@
 # Try a Pocket harness
 
-Pocket is a contest on Bittensor subnet 26 in which an entrant submits one JavaScript file called a harness, which tells an agent when to ask the model for help, when to use a tool and when to answer. This free sample lets you try your own file with a scripted model and see why one web fact passes or fails, and it needs no model key and gives no round score. It comes from [Check before you pay](https://check.loopholetape.com/), a site that shows what happened to the people who paid each Bittensor contest's entry fee. The seller also enters Pocket, and an AI agent produced this sample and the paid pack. The operator runs the real judge privately, so only the operator can give your entry a contest verdict.
+Pocket is a contest on Bittensor subnet 26 in which an entrant submits one JavaScript file called a harness, which tells an agent when to ask the model for help, when to use a tool and when to answer. This free sample lets you try your own file with a scripted model and see why one web fact passes or fails, and it needs no model key and gives no round score. It comes from [Check before you pay](https://check.loopholetape.com/), a site that shows what happened to the people who paid each Bittensor contest's entry fee. The seller also enters Pocket. The operator runs the real judge privately, so only the operator can give your entry a contest verdict.
 
 ## Run the sample
 

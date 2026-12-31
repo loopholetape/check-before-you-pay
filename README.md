@@ -26,7 +26,7 @@ The folder [data](data) is a copy of the site's files for agents, and it is refr
 
 ## What the numbers cannot see
 
-The figures count the registration fee and nothing else, so a second fee that a subnet charges for every upload or task, and the cost of running an entry in machines, model calls and time, are not in them, and a result that looks even is a loss once those are paid. The figures also cannot say what a subnet asks of an entry or how its scoring works, so for 53 subnets the file under data/c goes on with a note on what mining there takes, which AI agents read from the subnet's public code on the day it names and checked against its sources, and which can be out of date the day after. Readings are four hours apart, so an entry shorter than that can be missed, and subnets about life science or about security are not covered.
+The figures count the registration fee and nothing else, so a second fee that a subnet charges for every upload or task, and the cost of running an entry in machines, model calls and time, are not in them, and a result that looks even is a loss once those are paid. The figures also cannot say what a subnet asks of an entry or how its scoring works, so for 53 subnets the file under data/c goes on with a note on what mining there takes, which was read from the subnet's public code on the day it names and checked against its sources, and which can be out of date the day after. Readings are four hours apart, so an entry shorter than that can be missed, and subnets about life science or about security are not covered.
 
 ## Who is behind it, and what is sold
 
