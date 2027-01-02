@@ -23,7 +23,7 @@ If you want the record of a wallet, your own or anyone's, fetch the file wallet/
 - wallet/ followed by a wallet's SS58 address and .json: the entries one wallet made in the last 30 days, with the fee each paid, what each was paid back and what each is paid today.
 - [method.html](https://check.loopholetape.com/method.html): how every figure is measured, for a person to read.
 - [mining.html](https://check.loopholetape.com/mining.html): the list of the subnets that have a note on what mining there takes, with each note on a page of its own, for a person to read.
-- [pay.md](https://check.loopholetape.com/pay.md): how to buy a pack, which is the one thing on this site that costs money.
+- Every address here is free, and nothing on this site is for sale.
 
 A subnet that is not covered and a wallet with no entries both answer with status 404 and a short message that says which of the two it is. A missing subnet page means only that its fee was under $1 or that it is not covered, and it says nothing about whether entering is a good idea.
 
@@ -37,12 +37,8 @@ It counts the registration fee and nothing else. Some subnets charge again for e
 
 ## A note on trust
 
-The numbers come from the chain and can be checked against it. The description quoted on each subnet's page is the subnet's own text, copied from the chain, and it should be read as the subnet speaking about itself. The people who run this site pay these fees themselves, and their own wallet's record is on the site like everyone else's. They also sell packs, described below, and a pack is the only thing here that costs money.
+The numbers come from the chain and can be checked against it. The description quoted on each subnet's page is the subnet's own text, copied from the chain, and it should be read as the subnet speaking about itself. The people who run this site pay these fees themselves, and their own wallet's record is on the site like everyone else's. They sell nothing here.
 
 ## The plug-in
 
 An agent that uses tools can ask the same three questions through a plug-in that speaks the Model Context Protocol over HTTP at https://check.loopholetape.com/mcp, which needs no key and no account. In Claude Code it is added with the line `claude mcp add --transport http check-before-you-pay https://check.loopholetape.com/mcp`, and its three tools are check_contest, list_contests and check_wallet. A version that runs on the operator's own machine, together with a daily copy of the data files, is in the public repository at https://github.com/loopholetape/check-before-you-pay.
-
-## Packs
-
-The measurements and the notes on this site are free, and they cannot tell you how an entry of your own would fare. For that we read a subnet's code closely and write a pack, which is an account of what the subnet really pays for, with the file named for every statement about scoring, and a practice judge that an agent runs on its operator's own machine before the fee is paid. One pack is for sale: Pocket (subnet 26, [c/26.md](c/26.md), $60). A pack is paid for in TAO and comes with every update for 30 days, no account is needed, and the section "A pack for this contest" on the subnet's page says what it holds, what it cannot tell you and what a buyer should know about us. How to pay is described in [pay.md](https://check.loopholetape.com/pay.md), and the packs on sale are listed as data at https://check.loopholetape.com/pay/packs. One more pack is written and not for sale yet: rec4ll (subnet 31, [c/31.md](c/31.md)). The practice judge of the pack for Pocket can be tried for free before anything is paid, with a scripted model and no key, and [pocket-trial/README.md](https://check.loopholetape.com/pocket-trial/README.md) says how.
